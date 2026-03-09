@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1",
+        "title": "Pal Pal Official Music Video",
+        "artist": "Afusic (Prod. AliSoomroMusic)",
+        "duration": "0:00",
+        "src": "assets/song/Afusic Pal Pal Official Music Video Prod.AliSoomroMusic.mp3",
+        "cover": "assets/song/palpal.jpg"
+    },
+    {
+        "id": "2",
+        "title": "Deewane Official Video",
+        "artist": "Navaan Sandhu Ft Bir Daaku",
+        "duration": "0:00",
+        "src": "assets/song/Deewane Official Video Navaan Sandhu Ft Bir Daaku New Punjabi Songs 2025.mp3",
+        "cover": "assets/song/deewane.png"
+    },
+    {
+        "id": "3",
+        "title": "AZUL MV",
+        "artist": "GURU RANDHAWA",
+        "duration": "0:00",
+        "src": "assets/song/GURU RANDHAWA AZUL MV.mp3",
+        "cover": "assets/song/Azul-Lyrics-Guru-Randhawa.webp"
+    },
+    {
+        "id": "4",
+        "title": "KILLA MV",
+        "artist": "GURU RANDHAWA",
+        "duration": "0:00",
+        "src": "assets/song/GURU RANDHAWA KILLA MV BHUSHAN KUMAR.mp3",
+        "cover": "assets/song/killa1.jpg"
+    },
+    {
+        "id": "5",
+        "title": "SIRRA Official Video",
+        "artist": "Guru Randhawa",
+        "duration": "0:00",
+        "src": "assets/song/Guru Randhawa SIRRA Official Video.mp3",
+        "cover": "assets/song/SIRRA-LYRICS.webp"
+    },
+    {
+        "id": "6",
+        "title": "Kufar I Official Video",
+        "artist": "Diljit Dosanjh",
+        "duration": "0:00",
+        "src": "assets/song/Kufar I Official Video Diljit Dosanjh I Manushi Chhillar Aura I Raj Ranjodh I MixSingh.mp3",
+        "cover": "assets/song/kufar.jpg"
+    }
+]
